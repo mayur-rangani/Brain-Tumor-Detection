@@ -1,0 +1,38 @@
+WEEK 01 - DATASET AUDIT
+========================
+
+Total manifest records: 15586
+Existing files: 15586
+Missing files: 0
+Dimension verified: 15586
+Dimension mismatch: 0
+Unreadable files: 0
+Exclusion records: 0
+
+CATEGORY SUMMARY
+          task split tumor_label  is_mask  file_count
+classification  test      glioma    False         254
+classification  test  meningioma    False         306
+classification  test    no_tumor    False         140
+classification  test   pituitary    False         300
+classification train      glioma    False        1147
+classification train  meningioma    False        1329
+classification train    no_tumor    False        1067
+classification train   pituitary    False        1457
+  segmentation  test      glioma    False         254
+  segmentation  test      glioma     True         254
+  segmentation  test  meningioma    False         306
+  segmentation  test  meningioma     True         306
+  segmentation  test   pituitary    False         300
+  segmentation  test   pituitary     True         300
+  segmentation train      glioma    False        1147
+  segmentation train      glioma     True        1147
+  segmentation train  meningioma    False        1329
+  segmentation train  meningioma     True        1329
+  segmentation train   pituitary    False        1457
+  segmentation train   pituitary     True        1457
+
+EXCLUSION DETAILS
+Empty DataFrame
+Columns: [file_path, reason]
+Index: []
